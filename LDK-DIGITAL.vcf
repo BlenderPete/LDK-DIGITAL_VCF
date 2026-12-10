@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSIN:3.0
+N:Keis;Leonard;David;Herr;
+FN:Leonard Keis
+ORG:LDK DIGITAL
+TITLE:Inhaber
+TEL;TYPE=CELL,VOICE:+4917652835785
+EMAIL;TYPE=PREF,INTERNET:kontakt@ldk-digital.de
+URL:https://www.ldk-digital.de
+END:VCARD
